@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="portfolio.css">
+
+</head>
+
+<body><header class="header">
+
+    <a href="#" class="logo">Portfolio</a>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+        <i class="fa-solid fa-xmark"></i>
+    </label>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+  
+  
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Heloo, Its's me</h3>
+      <h1>Ebisa Aschalew</h1>
+      <h3>And I'm A <span>web designer</span> </h3>
+
+      <p>
+        with the beginner experience and learning this sector.
+        <br>expertise is to create and website design, frontend design and 
+        </p>
+                   
+    <div class="social-icons">
+
+    <a href="https://facebook.com/Ebakoo99">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://x.com/Ebisa">
+      <i class="fa-brands fa-twitter"></i>
+      
+    </a>
+
+    <a href="https://x.com/EbaSoft">
+    <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://linkedin.com/in/Ebisa_Aschalew12">
+    <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+      </div>
+
+        <a href="#" class="btn">Download CV</a>
+      
+    </div>
+    <div class="home-img">
+      <img src="photo1.jpg" alt="">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+
+    <div class="about-img">
+
+      <img src="photo2.jpg" alt="">
+
+    </div>
+
+    <div class="about-content">
+      <h2 class="heading">About <span>Me</span></h2>
+      <h3>Frontend Developer!</h3>
+      <p>
+        I am a third-year Software Engineering student at Jimma University with 
+        a passion for technology and continuous learning. I am a beginner-level web designer, 
+        currently developing my skills in HTML, CSS, and web development. I am also learning 
+        cybersecurity and exploring different areas of technology to 
+        expand my knowledge, improve my skills, and grow into a skilled software engineer.
+      </p>
+
+      <a href="#" class="btn">Read More</a>
+
+    </div>
+
+  </section>
+
+  <section class="services" id="services">
+    <h2 class="heading">
+      Our <span>Services</span>
+    </h2>
+
+    <div class="service-container">
+      <div class="servive-box">
+        <i class="fa-sharp fa-solid fa-code"></i>
+        <h3>Web Development</h3>
+        <p>
+          I am developing my web development skills, with a focus on front-end 
+          development using HTML and CSS. I enjoy creating responsive, attractive, 
+          and user-friendly websites. I am continuously practising, exploring new 
+          technologies, and improving my ability to turn creative ideas into functional 
+          web experiences.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="servive-box">
+        <i class="fa-sharp fa-solid fa-paintbrush"></i>
+        <h3>Graphics Designer</h3>
+        <p>I have strong skills in graphic design, with the ability to 
+          create attractive, creative, and professional visual content. 
+          I enjoy transforming ideas into meaningful designs that communicate 
+          messages effectively. I have experience creating posters, social media graphics, 
+          banners, and other visual materials, 
+          combining creativity, attention to detail, and design principles to produce 
+          engaging results.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="servive-box">
+        <i class="fa-notdog-duo fa-solid fa-chart-bar"></i>
+        <h3>Digital Marketing</h3>
+        <p>I have a basic understanding of digital marketing and am continuously 
+          developing my skills in promoting products, services, and brands online. 
+          I am interested in learning about content marketing, audience engagement, social 
+          media promotion, and online branding.
+           I enjoy exploring new strategies and improving my knowledge through practical experience.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+    </div>
+
+
+
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <h2 class="heading">Latest <span>Project</span></h2>
+    <div class="portfolio-container">
+      <div class="portfolio-box">
+        <img src="photo3.jpg" alt="">
+        <div class="portfolio-layer">
+          <h4>Web Design</h4>
+          <p>
+            I am developing my web development skills, with a focus on front-end 
+          development using HTML and CSS. I enjoy creating responsive, attractive, 
+          and user-friendly websites. 
+          </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="photo4.jpg" alt="">
+        <div class="portfolio-layer">
+          <h4>Graphics Design</h4>
+          <p>
+            Creating visually appealing designs that communicate ideas, 
+            capture attention, and bring creativity to life.
+          </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="photo5.jpg" alt="">
+        <div class="portfolio-layer">
+          <h4>Video Editing</h4>
+          <p>Transforming raw footage into engaging, 
+            professional videos through creative storytelling and smooth editing.
+          </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+      
+      <div class="portfolio-box">
+        <img src="photo6.jpg" alt="">
+        <div class="portfolio-layer">
+          <h4>Social Media Manager</h4>
+          <p>
+            Managing social media platforms, creating engaging content, 
+            and building strong online communities. 
+          </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+      
+      <div class="portfolio-box">
+        <img src="photo7.jpg" alt="">
+        <div class="portfolio-layer">
+          <h4>Literature</h4>
+          <p>Passionate about reading, writing, storytelling, 
+            and expressing ideas through words.
+          </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+      
+      <div class="portfolio-box">
+        <img src="photo8.jpg" alt="">
+        <div class="portfolio-layer">
+          <h4>Guitar</h4>
+          <p>
+           A passionate guitarist who enjoys creating music, 
+           expressing emotions, and exploring musical creativity.
+          </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="heading">
+      Contact <span>Me!</span>
+
+      <form action="#">
+        <div class="input-box">
+          <input type="text" placeholder="Full Name">
+          <input type="email" placeholder="Email Address">
+        </div>
+        <div class="input-box">
+          <input type="number" placeholder="Mobile Number">
+          <input type="text" placeholder="Email Subject">
+        </div>
+        <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message" class="btn">
+      </form>
+    </h2>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-text">
+      <p>
+        Copyright &copy; 2026 by Ebisa Aschalew | All Rights Reserved.|
+      </p>
+      <div class="footer-iconTop">
+        <a href="#home">
+          <i class="fa-sharp fa-solid fa-arrow-up-long"></i>
+        </a>
+      </div>
+      
+    </div>
+  </footer>
+
+
+  
+</body>
+</html>
+
+ 
